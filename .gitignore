@@ -1,0 +1,12 @@
+# Visual Studio workspace state
+.vs/
+
+# .NET build output and user-specific settings
+**/bin/
+**/obj/
+*.csproj.user
+
+# Local SQLite data
+api/data/*.db
+api/data/*.db-shm
+api/data/*.db-wal
